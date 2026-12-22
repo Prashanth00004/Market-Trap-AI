@@ -1,0 +1,30 @@
+{
+  "period": [
+    "2026-05-01 01:45:00",
+    "2026-11-30 19:15:00"
+  ],
+  "breakouts": 1570,
+  "trap_rate": 0.576,
+  "roc_auc": 0.699,
+  "accuracy": 0.669,
+  "accuracy_always_same_answer": 0.576,
+  "precision": 0.671,
+  "recall": 0.834,
+  "trades": 243,
+  "win_rate_after_fees": 0.494,
+  "avg_net_pct_per_trade": 0.072,
+  "avg_net_pct_95ci": [
+    -0.026,
+    0.174
+  ],
+  "max_drawdown_pct": 9.36,
+  "avg_net_pct_by_month": {
+    "2026-05": 0.092,
+    "2026-06": 0.373,
+    "2026-07": -0.046,
+    "2026-08": -0.027,
+    "2026-09": 0.078,
+    "2026-10": 0.053,
+    "2026-11": -0.018
+  }
+}

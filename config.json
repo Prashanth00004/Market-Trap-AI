@@ -1,0 +1,13 @@
+{
+  "candle_minutes": 15,
+  "lookback_bars": 24,
+  "reentry_bars": 4,
+  "equal_level_tolerance": 0.0015,
+  "warmup_bars": 500,
+  "killzones_utc": [[13, 16], [23, 2], [7, 9]],
+  "first_test_month_index": 5,
+  "signal_quantile": 0.8,
+  "hold_bars": 16,
+  "round_trip_fee_bps": 10,
+  "logistic_C": 0.1
+}
