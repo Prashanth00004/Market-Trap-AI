@@ -6,26 +6,28 @@ within 4 candles (1 hour).
 
 Trained on real BTCUSDT 15-minute candles from Binance, December 2025 to November 2026.
 
-> **Research project, not financial advice.** The trading profit below is not
-> statistically proven. Do not trade real money with it.
+> **Research project, not financial advice.** The strategy lost money
+> after fees on unseen data. Do not trade real money with it.
 
 ## Results
 
-Each month from May to November 2026 was predicted by a model trained only on earlier months.
+**It predicts traps better than guessing, but it does not make money after fees.**
 
-| | Result |
-|---|---|
-| ROC-AUC (0.5 = guessing) | 0.699 |
-| Accuracy | 66.9% (always answering "trap": 57.6%) |
-| Precision / recall | 67.1% / 83.4% |
-| Trades (one at a time, 4-hour hold) | 243 |
-| Average profit per trade after 0.10% fees | +0.07% (95% range: -0.03% to +0.17%) |
-| Profitable months | 4 of 7 |
+| | Unseen year (Dec 2024 - Nov 2025) | Month-by-month test (May - Nov 2026) |
+|---|---|---|
+| ROC-AUC (0.5 = guessing) | 0.675 | 0.699 |
+| Accuracy | 66.1% | 66.9% |
+| Accuracy of always answering "trap" | 57.8% | 57.6% |
+| Precision / recall | 65.7% / 86.7% | 67.1% / 83.4% |
+| Trades (one at a time, 4-hour hold) | 459 | 243 |
+| Average result per trade after 0.10% fees | **-0.04%** (95% range: -0.12% to +0.04%) | +0.07% (95% range: -0.03% to +0.17%) |
+| Largest drawdown (sum of trade results) | 33.3% | 9.4% |
 
-The model predicts traps better than guessing. Its profit range includes zero, so the
-profit could be luck. Slippage and funding costs are not included. The features and
-rules were chosen while looking at this same year, so expect worse results on new
-data. Full numbers: `reports/walk_forward.json`.
+The unseen year is the fairer test: the saved model was scored on it once, with nothing
+changed. The features and rules were chosen while looking at the 2026 data. The unseen
+year is earlier than the training year, so it checks whether the pattern is general,
+not how the model would have traded live. Slippage and funding costs are not included.
+Full numbers: `reports/unseen_data.json` and `reports/walk_forward.json`.
 
 ## Use
 
